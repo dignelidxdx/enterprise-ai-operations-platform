@@ -1,0 +1,11 @@
+[
+  {
+    "product_id": "product-a",
+    "stock_on_hand": 100,
+    "daily_demand": 10,
+    "lead_time_days": 14,
+    "safety_stock_days": 7,
+    "unit_cost": "50",
+    "pending_purchase": 0
+  }
+]
